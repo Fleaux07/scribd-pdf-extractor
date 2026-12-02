@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <title>Scribd PDF Extractor</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header>
+      <img src="../icons/icon32.png" alt="" width="20" height="20" />
+      <h1>Scribd PDF Extractor</h1>
+    </header>
+
+    <form id="form">
+      <label for="input">Document Scribd (lien ou identifiant)</label>
+      <input id="input" type="text" placeholder="https://www.scribd.com/document/123456789/…" autocomplete="off" spellcheck="false" />
+      <p id="detected" class="hint"></p>
+      <button id="start" type="submit">Extraire en PDF</button>
+    </form>
+
+    <section id="status" class="status" hidden>
+      <div class="status-line">
+        <span id="status-dot" class="dot"></span>
+        <span id="status-text"></span>
+      </div>
+      <progress id="progress" max="100" value="0" hidden></progress>
+      <p id="status-error" class="error" hidden></p>
+    </section>
+
+    <footer>
+      Enregistre ce que le lecteur affiche, dans un nouvel onglet. Ne fermez pas cet onglet pendant l'extraction.
+    </footer>
+
+    <script src="popup.js" type="module"></script>
+  </body>
+</html>

@@ -1,0 +1,16 @@
+{
+  "name": "scribd-pdf-extractor",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Extension Chrome (MV3) qui enregistre en PDF le document Scribd affiché dans le navigateur.",
+  "type": "module",
+  "scripts": {
+    "icons": "node tools/make-icons.mjs",
+    "test:capture": "node tools/test-capture.mjs",
+    "test:extension": "node tools/test-extension.mjs",
+    "zip": "powershell -NoProfile -Command \"Compress-Archive -Force -Path manifest.json,src,icons -DestinationPath scribd-pdf-extractor.zip\""
+  },
+  "devDependencies": {
+    "puppeteer-core": "^24.0.0"
+  }
+}
